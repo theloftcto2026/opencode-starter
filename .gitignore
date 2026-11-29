@@ -1,0 +1,26 @@
+# Operating system and editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Archives and local packaging
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Scratch and agent working files
+tmp-*
+Claude outputs/
+.venv/
+node_modules/
+dist/
+build/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
