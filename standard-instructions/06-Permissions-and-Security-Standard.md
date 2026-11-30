@@ -1,9 +1,10 @@
 # Permissions & Security Standard
 
-**Version:** 1.0
+**Version:** 1.1
 **Date:** Generated with opencode-starter
 **Status:** Active. Applies to the team, every contractor, and every project.
 
+**Changelog v1.1:** Section 8 adds a code audit before go-live and an always-check list for APIs.
 **Changelog v1.0:** First release: repositories, onboarding/offboarding, access register, accounts, incident response, vulnerability response, server hardening.
 
 ---
@@ -117,6 +118,15 @@ Every design document's Risks section includes the main security and privacy ris
 - **Read the effective proxy config** for directives a named advisory concerns, and compare the package changelog with the advisory IDs, since distributions backport fixes without changing the upstream version.
 - **Never run a clean command in a deployed folder** (it holds live uploads and certificates). Deploys arrive from CI and carry what is on the main branch. A spare copy made only for scanning gets no secrets or database access and is deleted afterwards.
 - **DNS:** keep each production zone in one controlled place, and export or screenshot every record before changing nameservers or deleting a site or domain. A subdomain can be its own zone, so the parent export alone is not enough.
+
+### Code audit before go-live
+
+- Before a system goes live, and after a major change to sign-in, roles or payments, run a source-code security review. It does not replace the routine vulnerability check above.
+- Use a focused review of sign-in, authorization, file uploads and payments by default (the `security-audit` skill in `SKILLS-SETUP.md`). Run a full automated audit only inside a sandbox that has no network access and writes only to a scratch folder.
+- Use only a model approved for private code (no retention, no training on input).
+- Write results outside the repository. Never commit them or paste them into chat. Work from a copy of the source that excludes environment and key files.
+- Treat an unconfirmed lead as a lead until a second person checks it. Handle a confirmed finding under this section.
+- Always check: a role or privilege field is never taken from the request body (registration, profile update); administrator accounts are created only by seed or script; uploaded file types come from an allowlist, not the client; files with personal or payment data are served only behind a login.
 
 ---
 

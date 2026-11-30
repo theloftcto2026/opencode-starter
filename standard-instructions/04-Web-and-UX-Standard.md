@@ -1,9 +1,10 @@
 # Web & UX Standard
 
-**Version:** 1.0
+**Version:** 1.1
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every screen built, web or mobile.
 
+**Changelog v1.1:** Section 1 adds a rule to consult a current web-practice reference when writing front-end code.
 **Changelog v1.0:** First release: mobile-first rules, the unslop process, order of work, and seven UX laws as build rules.
 
 ---
@@ -19,6 +20,7 @@
 - Single-pane navigation on mobile for list/detail views, with an explicit back control.
 - Images responsive (`max-width: 100%`, sensible `srcset` / lazy loading); the primary content and call to action visible without scrolling on a phone.
 - Assume mid-range phones and mobile data: keep pages light.
+- When writing HTML, CSS or client-side JavaScript, consult a current web-practice reference (for example the `modern-web-guidance` skill in `SKILLS-SETUP.md`) before relying on remembered patterns, because browser features change quickly. Where it disagrees with this standard, this standard wins; note the conflict in the delivery summary.
 
 ### 2. Run unslop on every build (required)
 

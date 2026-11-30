@@ -1,9 +1,10 @@
 # Skills Setup
 
-**Version:** 1.0
+**Version:** 1.1
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for obtaining and registering agent skills.
 
+**Changelog v1.1:** Adds `modern-web-guidance` (Section 7) and `security-audit` (Section 6), with the safe-use notes for each.
 **Changelog v1.0:** First release: all 38 available skills, grouped by category, with tool-agnostic setup guidance.
 
 ---
@@ -89,6 +90,7 @@ Optional MCP tools (Playwright headless Chrome, browser automation) are configur
 | `report` | Report an OpenCode issue or bug: collect diagnostics, add reproduction context, publish via GitHub CLI. | OpenCode-specific; needs GitHub CLI. |
 | `skill-creator` | Create, modify, improve, and evaluate skills. Run evals, benchmark variance, optimize trigger descriptions. | Obtain by name. Use it to author your own skills once comfortable. |
 | `output-skill` (`full-output-enforcement`) | Override default truncation: enforce complete code generation, ban placeholders, handle token-limit splits cleanly. | Obtain by name. Use for exhaustive output tasks. |
+| `security-audit` | Source-code security review before go-live: focused review of sign-in, authorization, uploads and payments; an optional full multi-step audit. MIT licensed. | Install with `npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`. Default to the focused review; run the full audit only inside a sandbox with no network access. Use only a model approved for private code, and write results outside the repository. |
 
 ---
 
@@ -97,6 +99,7 @@ Optional MCP tools (Playwright headless Chrome, browser automation) are configur
 | Skill | Purpose / when to use | Setup note |
 |---|---|---|
 | `web-design-guidelines` | Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, audit design, or check best practices. | Obtain by name. |
+| `modern-web-guidance` | Current best practice for HTML, CSS and client-side JavaScript (layout, dialogs, scroll and motion, performance, forms). Consult it when writing front-end code. Code Apache 2.0, guides CC BY 4.0 (by Google Chrome team); keep the credit. | Install with `npx skills add GoogleChrome/modern-web-guidance` rather than the auto-updating install, so guidance changes only when you update it. Check its telemetry setting and turn it off if you prefer. Where it disagrees with your own standards, yours win. |
 
 ---
 
