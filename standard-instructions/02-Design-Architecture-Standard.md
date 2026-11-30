@@ -1,9 +1,10 @@
 # Design & Architecture Standard
 
-**Version:** 1.0
+**Version:** 1.1
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every design & architecture document.
 
+**Changelog v1.1:** Section 2 adds a plan freshness check before building from an older plan.
 **Changelog v1.0:** First release: document structure, UI/UX inventory, approval gate, required additions, right-sized security, handover.
 
 ---
@@ -44,6 +45,7 @@ No development starts until the design document and the plan are approved by the
 - Changes after approval are a change request: update the design and plan, and if scope or cost moves, reissue the affected estimate or quote. Do not absorb changes silently mid-build.
 - The approved design, plan, and any estimate or quote must agree before the gate is passed.
 - If asked to start building before the gate is passed, flag it rather than proceeding.
+- **Plan freshness check.** Before building from a plan that predates the current index version, re-read the index and the standards that apply to the build, then update the plan's "standards read" line with each standard and its version. List anything in the plan that now conflicts with a newer standard and settle it first. If this changes an approved plan, it needs re-approval as above.
 
 ---
 
