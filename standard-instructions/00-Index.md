@@ -1,9 +1,10 @@
 # Standards Index
 
-**Version:** 1.2
+**Version:** 1.3
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
+**Changelog v1.3:** Skills Setup is now v1.2 (adds optional `chrome-extensions`, installed alongside `modern-web-guidance`).
 **Changelog v1.2:** Web & UX Standard is now v1.1 (consult a web-practice reference), Permissions & Security Standard is v1.1 (code audit before go-live), and Skills Setup is v1.1 (two skills added).
 **Changelog v1.1:** Adds Section 5, Provenance & Maintenance: how this generic set relates to the internal source, the port-not-mirror rule, and the leak-check gate.
 **Changelog v1.0:** First release: planning, design & architecture, coding, web & UX, documentation, permissions & security, file naming, and skills setup.

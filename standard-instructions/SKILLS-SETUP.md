@@ -1,9 +1,10 @@
 # Skills Setup
 
-**Version:** 1.1
+**Version:** 1.2
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for obtaining and registering agent skills.
 
+**Changelog v1.2:** Adds `chrome-extensions` (Section 2) as an optional companion skill installed alongside `modern-web-guidance`; no workflow change.
 **Changelog v1.1:** Adds `modern-web-guidance` (Section 7) and `security-audit` (Section 6), with the safe-use notes for each.
 **Changelog v1.0:** First release: all 38 available skills, grouped by category, with tool-agnostic setup guidance.
 
@@ -26,6 +27,7 @@ A skill is a **folder**, not an app. It contains a `SKILL.md` (the instructions 
 | `browser` | Open and read pages, click and fill forms, take screenshots, check console and network logs, profile performance. Use for web checks in the OpenCode desktop app. | OpenCode desktop tool. Requires the in-app browser tools enabled. |
 | `built-in-browser` | Read before using the built-in browser pane (Claude desktop). Covers persistent sign-ins, reading pages as text, site approvals. | Claude-desktop-specific; needs an equivalent in your tool or read as guidance. |
 | `chrome-browser` | Read before using Claude in Chrome, the browser extension acting in the user's real Chrome. | Chrome-extension-specific; needs the extension or read as guidance. |
+| `chrome-extensions` | Build, debug and publish Manifest V3 Chrome extensions (`chrome.*` APIs, content scripts, side panel, Web Store publishing). Installed alongside `modern-web-guidance`; not used by these standards. | Obtain by name. Chrome-extension-specific; read as guidance if you don't build extensions. |
 | `computer-use` | Read before controlling an app on the user's own computer (Finder, Settings, desktop apps) or looking at the screen. | Desktop-control-specific; needs the computer-use tools enabled. |
 
 Optional MCP tools (Playwright headless Chrome, browser automation) are configured at the harness level, not as skills. Add them only if your tool supports MCP and you need screenshots or browser checks.
