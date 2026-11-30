@@ -1,9 +1,10 @@
 # Standards Index
 
-**Version:** 1.4
+**Version:** 1.5
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
+**Changelog v1.5:** Design & Architecture Standard is now v1.2 (visual references must match the design system).
 **Changelog v1.4:** Design & Architecture Standard is now v1.1 (plan freshness check).
 **Changelog v1.3:** Skills Setup is now v1.2 (adds optional `chrome-extensions`, installed alongside `modern-web-guidance`).
 **Changelog v1.2:** Web & UX Standard is now v1.1 (consult a web-practice reference), Permissions & Security Standard is v1.1 (code audit before go-live), and Skills Setup is v1.1 (two skills added).

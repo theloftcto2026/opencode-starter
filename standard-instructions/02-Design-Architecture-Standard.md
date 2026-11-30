@@ -1,9 +1,10 @@
 # Design & Architecture Standard
 
-**Version:** 1.1
+**Version:** 1.2
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every design & architecture document.
 
+**Changelog v1.2:** Section 1 adds that visual references must match the design system.
 **Changelog v1.1:** Section 2 adds a plan freshness check before building from an older plan.
 **Changelog v1.0:** First release: document structure, UI/UX inventory, approval gate, required additions, right-sized security, handover.
 
@@ -23,6 +24,7 @@ This section is the design work itself, not a stack mention. "Frontend Architect
 - **Key user flows** — step-by-step walkthroughs of primary tasks, not a feature list.
 - **Layout descriptions per key screen** — wireframe-level text describing structure and hierarchy. Link real wireframes or design files if they exist.
 - **Design system basics** — palette, typography, spacing, and component conventions with an intentional, non-templated direction. Default the palette to colors from the client's or product's existing brand assets where available; otherwise state a neutral default and flag it as provisional.
+  - **Visual references must match the design system.** Any mockup, demo or preview built from the design document, including one styled after a reference site or another brand, must use its palette, typography and components before delivery. The design document wins by default. If the look is changed on purpose, update the document and its version first (re-approve it if it was approved), then rebuild the visuals.
 - **Iconography** — use SVG icon sets (for example Lucide or Heroicons), never emojis, in any user-facing UI.
 - **Responsive and accessibility considerations** — target breakpoints and requirements of the actual user base (low-end devices, connectivity, assistive technology).
 
