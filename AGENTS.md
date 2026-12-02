@@ -56,7 +56,7 @@ All paths below are relative to `STANDARDS_PATH`.
 
 - **Re-read before you write.** Another session may have changed a shared file since you last read it. Re-read it from disk right before every write and change only your own entries.
 - **Re-read a document before you describe it.** Before describing, quoting, or planning changes to a document, read it from disk even if you wrote it earlier in the session. Code files are read before every edit.
-- **Check live state before you state it.** Before reporting anything that can change outside the session (a commit's status, a file's current contents or version, whether something was sent), check it again at that moment. If you did not re-check, say "as of my last check at <time>".
+- **Check live state before you state it.** Before reporting anything that can change outside the session (a commit's status, a file's current contents or version, whether something was sent), check it again at that moment. For a commit, run `git fetch` and then `git log origin/main..HEAD` (a plain `git status` only compares with the last fetch). If you did not re-check, say "as of my last check at <time>".
 - **Note your own oversights.** When you make a mistake or find a gap, say so plainly, name the gap in the process that allowed it, and propose the fix.
 - **Read the minimum number of files.** Use targeted search, not repository-wide scans. Think before coding.
 - **Change only the files the task affects.** Reuse existing patterns and components. No unprompted refactors. Preserve the architecture described in the documentation.

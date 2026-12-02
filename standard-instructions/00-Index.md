@@ -1,9 +1,10 @@
 # Standards Index
 
-**Version:** 1.5
+**Version:** 1.6
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
+**Changelog v1.6:** The "check live state" rule now says how to check a push: fetch, then compare the branch with its remote.
 **Changelog v1.5:** Design & Architecture Standard is now v1.2 (visual references must match the design system).
 **Changelog v1.4:** Design & Architecture Standard is now v1.1 (plan freshness check).
 **Changelog v1.3:** Skills Setup is now v1.2 (adds optional `chrome-extensions`, installed alongside `modern-web-guidance`).
@@ -52,7 +53,7 @@ Stages are not a strict sequence: a single task often touches several standards.
 
 - **Re-read before you write.** Another session may have changed a shared file since you last read it. Re-read it from disk right before every write and change only your own entries.
 - **Re-read a document before you describe it.** Before describing, quoting, or planning changes to a document, read it from disk even if you wrote it earlier in the session. Code files are read before every edit.
-- **Check live state before you state it.** Before reporting anything that can change outside the session, check it again at that moment. If you did not re-check, say "as of my last check at <time>".
+- **Check live state before you state it.** Before reporting anything that can change outside the session, check it again at that moment. For a commit, run `git fetch` and then `git log origin/main..HEAD` (a plain `git status` only compares with the last fetch). If you did not re-check, say "as of my last check at <time>".
 - **Resumed or compacted sessions.** After a session resumes or its context is compacted, re-read this Index and the standards for the task in hand before committing or editing documents. A summary of earlier work does not carry the current rules.
 - **Note your own oversights.** When you notice a mistake of your own or a gap in the process, say so plainly and propose a fix so it does not happen again.
 - **Read the minimum number of files.** Use targeted search, not repository-wide scans.
