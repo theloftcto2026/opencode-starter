@@ -35,7 +35,7 @@ All paths below are relative to `STANDARDS_PATH`.
 | `01-Planning-Standard.md` | Work breakdown structure, priorities, estimates, status vocabulary, approval gates. |
 | `02-Design-Architecture-Standard.md` | Design document structure, UI/UX inventory, risks, access matrix, handover. |
 | `03-Coding-Standard.md` | API structure, error handling, database access, security headers, design patterns. |
-| `04-Web-and-UX-Standard.md` | Mobile-first layout, the unslop process, seven UX laws, order of work. |
+| `04-Web-and-UX-Standard.md` | Mobile-first layout, the unslop process, seven UX laws, order of work, demo briefs. |
 | `05-Documentation-Standard.md` | Generated code maps vs hand-written guides, when to regenerate, no secrets in docs. |
 | `06-Permissions-and-Security-Standard.md` | Repository access, least privilege, commit rules, onboarding/offboarding, incident response. |
 | `07-File-Naming-and-Rules-Standard.md` | Naming conventions, versioning, backups and scratch files. |
@@ -60,6 +60,7 @@ All paths below are relative to `STANDARDS_PATH`.
 - **Note your own oversights.** When you make a mistake or find a gap, say so plainly, name the gap in the process that allowed it, and propose the fix.
 - **Read the minimum number of files.** Use targeted search, not repository-wide scans. Think before coding.
 - **Change only the files the task affects.** Reuse existing patterns and components. No unprompted refactors. Preserve the architecture described in the documentation.
+- **Demos and prototypes need an approved brief first.** Before generating any demo or prototype, read `04-Web-and-UX-Standard.md` Section 7, write the brief, and wait for approval in chat. If a request says "app", ask whether it means a web app, a mobile app, or both. Do not write code from a single prompt.
 - **Move rather than delete.** Before moving a file, search for references to its name and path and update them in the same session. Permanent deletion is the user's decision.
 
 ---

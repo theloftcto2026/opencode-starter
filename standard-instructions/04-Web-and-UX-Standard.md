@@ -1,9 +1,10 @@
 # Web & UX Standard
 
-**Version:** 1.1
+**Version:** 1.2
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every screen built, web or mobile.
 
+**Changelog v1.2:** New Section 7: demos and prototypes start with an approved brief, and vague words such as "app" are resolved before building.
 **Changelog v1.1:** Section 1 adds a rule to consult a current web-practice reference when writing front-end code.
 **Changelog v1.0:** First release: mobile-first rules, the unslop process, order of work, and seven UX laws as build rules.
 
@@ -59,6 +60,15 @@ Every hosted site needs a self-contained error page set (at least a `404.html`, 
 ### 6. Changing text on a CMS-driven site
 
 Before editing any text in a page's HTML, check whether it is a CMS block. An element marked as a content block has its HTML as only a default, overridden at runtime. Check the repo guide and the CMS seed data for the page, section, and block key. Change it in three places: the live CMS block, the seed file (a reseed would otherwise undo the edit), and the HTML default. Tell the user which of the three you changed, since the live block is saved in the database. Text outside the CMS goes live with the next deploy.
+
+### 7. Demos and prototypes: brief first
+
+A demo or prototype is never generated from a single prompt. Before any code, write a one-page brief, show it to the requester, and wait for a yes in chat. Reading it is not approval. Typo and bug fixes on an approved demo skip the brief.
+
+- **Resolve vague words.** "App" is never accepted alone: ask whether it means a web app, a mobile app (shown as a phone-framed screen, since a demo has no build step and no backend) or both. Do the same for "system", "portal", "website" and "dashboard" when the meaning changes what you build.
+- **The brief covers:** who asked and why, and whether a similar demo already exists; the platform; research on the industry and its usual workflows, with sources; the system definition (roles, modules and screens marked must-have or nice-to-have, the three to five flows to show working, what is simulated, what is out of scope); which views are included and which opens first (a mobile app opens on the phone-framed view); the visual identity; a sample-data plan including language and tone; delivery and checks; and an approval record (who, date, version).
+- **List assumptions and open questions.** Anything the requester did not say is an assumption; ask about anything unknown before building.
+- **Changes after approval.** A change to the platform, views or modules needs a new approval. The project owner may waive the brief for one named request; note the waiver in the delivery summary.
 
 ---
 
