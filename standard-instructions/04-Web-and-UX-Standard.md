@@ -1,9 +1,10 @@
 # Web & UX Standard
 
-**Version:** 1.2
+**Version:** 1.3
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every screen built, web or mobile.
 
+**Changelog v1.3:** Part B adds a design-review checklist (Nielsen's 10 usability heuristics), names the platform guidelines to follow when unsure, and lists five WCAG 2.2 checks that automated tools usually miss.
 **Changelog v1.2:** New Section 7: demos and prototypes start with an approved brief, and vague words such as "app" are resolved before building.
 **Changelog v1.1:** Section 1 adds a rule to consult a current web-practice reference when writing front-end code.
 **Changelog v1.0:** First release: mobile-first rules, the unslop process, order of work, and seven UX laws as build rules.
@@ -81,10 +82,24 @@ Check these when a screen is built and again before delivery. If a screen breaks
 | **Fitts's Law** — big, near targets are faster to hit | Touch targets at least 44 × 44 px on web and 48 × 48 dp on Android, with at least 8 px between them. Put the main action where the thumb reaches (bottom half on phones). Make destructive actions smaller and keep them away from the main action. |
 | **Hick's Law** — more choices, slower decisions | Show only the choices the task needs; put advanced options behind "More" or settings. A form step asks for one thing. Default to the most common choice. |
 | **Miller's Law** — people hold about 7 items at once | Group menus, settings, and fields into sections of no more than about 7. Split long numbers and codes into chunks. |
-| **Jakob's Law** — people expect the app to work like apps they use | Follow the platform: Back always does something visible, a logo goes home, search and menu sit where expected, links look like links. No custom gestures without a visible button for the same action. |
+| **Jakob's Law** — people expect the app to work like apps they use | Follow the platform: Back always does something visible, a logo goes home, search and menu sit where expected, links look like links. No custom gestures without a visible button for the same action. When unsure how a control should behave, follow Material Design (Android and web) or Apple's Human Interface Guidelines (iOS). |
 | **Von Restorff Effect** — the item that differs is remembered | One primary button per screen (the only filled, accent-colored one). Warnings and errors use a distinct color and an icon or text, never color alone. Highlighting more than one thing per screen cancels it out. |
 | **Zeigarnik Effect** — unfinished tasks stay on the mind | Show what is left to set up ("2 steps left") and let the user return later. Save drafts so leaving costs nothing. Use for reminders, never to nag: show each reminder at most once per session and let the user hide it. |
 | **Goal Gradient Effect** — people speed up near the finish | Multi-step flows show progress ("Step 3 of 4" or a bar). Count a step already done as progress where true. |
+
+### Design review checklist
+
+Review each new or changed screen against Nielsen's 10 usability heuristics (Nielsen Norman Group): system status is visible; words and order match the real world; users can undo and leave; consistency with the platform and the rest of the app; errors are prevented; options are visible rather than remembered; shortcuts for frequent users; nothing on screen that doesn't help; errors say what went wrong and how to fix it; help is easy to find. Note any failures in the delivery summary.
+
+### WCAG 2.2 checks the tools miss
+
+Automated accessibility checkers rarely catch these (WCAG 2.2, levels A and AA). Check them by hand:
+
+- **Focus stays visible:** sticky headers, banners and toasts never cover the control that has keyboard focus.
+- **No drag-only actions:** reordering, sliders and swipe actions also work with plain taps or clicks.
+- **Help in one place:** help or contact links sit in the same place on every page.
+- **Don't ask twice:** a multi-step flow fills in or offers what the user already entered.
+- **Sign-in without memory tests:** password and code fields allow paste and password managers; no puzzles.
 
 ---
 
