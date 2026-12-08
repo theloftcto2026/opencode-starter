@@ -1,10 +1,9 @@
 # Web & UX Standard
 
-**Version:** 1.4
+**Version:** 1.3
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every screen built, web or mobile.
 
-**Changelog v1.4:** Part B adds long lists next to an action: show about 7 items, the rest behind "Show N more", and keep the action in view.
 **Changelog v1.3:** Part B adds a design-review checklist (Nielsen's 10 usability heuristics), names the platform guidelines to follow when unsure, and lists five WCAG 2.2 checks that automated tools usually miss.
 **Changelog v1.2:** New Section 7: demos and prototypes start with an approved brief, and vague words such as "app" are resolved before building.
 **Changelog v1.1:** Section 1 adds a rule to consult a current web-practice reference when writing front-end code.
@@ -91,10 +90,6 @@ Check these when a screen is built and again before delivery. If a screen breaks
 ### Design review checklist
 
 Review each new or changed screen against Nielsen's 10 usability heuristics (Nielsen Norman Group): system status is visible; words and order match the real world; users can undo and leave; consistency with the platform and the rest of the app; errors are prevented; options are visible rather than remembered; shortcuts for frequent users; nothing on screen that doesn't help; errors say what went wrong and how to fix it; help is easy to find. Note any failures in the delivery summary.
-
-### Long lists next to an action
-
-A card, panel or section that lists many items next to a button (plan features, what is included) shows the first **about 7** items (Hick's and Miller's laws) and puts the rest behind a "Show N more" control that says how many are hidden and becomes "Show less" when open. The button stays where it is, aligned across cards in a row, and never moves out of view because of the list. Use a native disclosure (`<details>`/`<summary>` on the web, or a button with `aria-expanded`), at least 44 px tall, so it works by keyboard and without JavaScript. Put the items people decide on first.
 
 ### WCAG 2.2 checks the tools miss
 

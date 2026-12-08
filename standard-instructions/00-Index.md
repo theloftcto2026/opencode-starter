@@ -1,10 +1,9 @@
 # Standards Index
 
-**Version:** 1.9
+**Version:** 1.8
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
-**Changelog v1.9:** Web & UX Standard is now v1.4 (long lists next to an action).
 **Changelog v1.8:** Web & UX Standard is now v1.3 (design-review checklist, platform guidelines, five WCAG 2.2 checks).
 **Changelog v1.7:** Web & UX Standard is now v1.2 (Section 7: demos and prototypes start with an approved brief).
 **Changelog v1.6:** The "check live state" rule now says how to check a push: fetch, then compare the branch with its remote.
