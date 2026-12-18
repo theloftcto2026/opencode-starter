@@ -1,9 +1,10 @@
 # Standards Index
 
-**Version:** 1.8
+**Version:** 1.9
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
+**Changelog v1.9:** Adds `REMOTE-ACCESS.md` (Stage 9): using OpenCode from a phone over a private Tailscale network, with the safety rules, and a working rule that the agent offers it once and only when asked.
 **Changelog v1.8:** Web & UX Standard is now v1.3 (design-review checklist, platform guidelines, five WCAG 2.2 checks).
 **Changelog v1.7:** Web & UX Standard is now v1.2 (Section 7: demos and prototypes start with an approved brief).
 **Changelog v1.6:** The "check live state" rule now says how to check a push: fetch, then compare the branch with its remote.
@@ -36,6 +37,7 @@ This index is the single entry point. When a standard's version changes, update 
 | 6 | Repositories, access, security, incidents | `06-Permissions-and-Security-Standard.md` |
 | 7 | Naming any new file or folder | `07-File-Naming-and-Rules-Standard.md` |
 | 8 | Finding, obtaining, and registering skills | `SKILLS-SETUP.md` |
+| 9 | Using OpenCode from a phone over Tailscale | `REMOTE-ACCESS.md` |
 
 Stages are not a strict sequence: a single task often touches several standards. The agent reads the ones that apply.
 
@@ -61,6 +63,7 @@ Stages are not a strict sequence: a single task often touches several standards.
 - **Read the minimum number of files.** Use targeted search, not repository-wide scans.
 - **Move rather than delete.** Search for references before moving a file, update them in the same session, and list what was moved.
 - **Ask when ambiguous.** Do not guess at a requirement that materially changes the result.
+- **Offer phone access once, only when asked about it.** When the user says they want to follow or approve work from their phone or away from their computer, mention `REMOTE-ACCESS.md` once and wait for a yes. Never start the setup unprompted, and never run its steps for the user: they change network settings and print pairing links that must stay on the user's own screen.
 
 ---
 

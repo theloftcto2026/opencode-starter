@@ -9,7 +9,7 @@ A generic, drop-in instruction set for an AI coding agent. It covers planning, d
 | Path | What it is | Where it goes |
 |---|---|---|
 | `AGENTS.md` | The entry point every session reads; it loads the standards | Copy to your OpenCode global config folder: `~/.config/opencode/AGENTS.md` (Windows: `%USERPROFILE%\.config\opencode\AGENTS.md`) |
-| `standard-instructions/` | The nine standard files (index, seven standards, skills setup) | Keep anywhere on disk; the agent saves its absolute path as `STANDARDS_PATH` on first run |
+| `standard-instructions/` | The ten standard files (index, seven standards, skills setup, remote access) | Keep anywhere on disk; the agent saves its absolute path as `STANDARDS_PATH` on first run |
 | `standard-instructions/SKILLS-SETUP.md` | How to obtain, register, and use skills | Read in place |
 | `scripts/check-forbidden-terms.ps1` | A gate that scans for leaked internal terms before a commit | Run from the repo root |
 
@@ -31,7 +31,7 @@ A generic, drop-in instruction set for an AI coding agent. It covers planning, d
 
 - `AGENTS.md` holds a single `STANDARDS_PATH` line. Until it is set, every session starts by asking where the standards live, then saves the answer.
 - The **copy in your config folder is the live file**. The `opencode-starter/AGENTS.md` here is only the source — re-copy it if you change it later.
-- The nine standard files are read on demand: the agent reads `00-Index.md` first, then only the standards the task needs.
+- The ten standard files are read on demand: the agent reads `00-Index.md` first, then only the standards the task needs.
 
 ---
 
@@ -48,6 +48,7 @@ A generic, drop-in instruction set for an AI coding agent. It covers planning, d
 | `06-Permissions-and-Security-Standard.md` | Repository access, least privilege, commit identity, onboarding and offboarding, access register, incident and vulnerability response | Managing people, access, or a security event |
 | `07-File-Naming-and-Rules-Standard.md` | Naming conventions, character rules, versioning, backups and scratch files | Creating or naming any file or folder |
 | `SKILLS-SETUP.md` | All available skills: what each does, where to get it, how to register it, and a setup checklist | Setting up or adding agent skills |
+| `REMOTE-ACCESS.md` | Reaching OpenCode on your computer from a phone over a private Tailscale network, with safety rules and fixes | Wanting to supervise the agent away from your desk |
 
 ---
 
