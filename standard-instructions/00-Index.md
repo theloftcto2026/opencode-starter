@@ -1,9 +1,10 @@
 # Standards Index
 
-**Version:** 1.9
+**Version:** 1.10
 **Date:** Generated with opencode-starter
 **Status:** Active. Start here. Lists every standard, the order they apply in, canonical paths, and document conventions.
 
+**Changelog v1.10:** Web & UX Standard is now v1.4, and a working rule says an improvement made on one screen is applied everywhere the same pattern appears.
 **Changelog v1.9:** Adds `REMOTE-ACCESS.md` (Stage 9): using OpenCode from a phone over a private Tailscale network, with the safety rules, and a working rule that the agent offers it once and only when asked.
 **Changelog v1.8:** Web & UX Standard is now v1.3 (design-review checklist, platform guidelines, five WCAG 2.2 checks).
 **Changelog v1.7:** Web & UX Standard is now v1.2 (Section 7: demos and prototypes start with an approved brief).
@@ -60,6 +61,7 @@ Stages are not a strict sequence: a single task often touches several standards.
 - **Check live state before you state it.** Before reporting anything that can change outside the session, check it again at that moment. For a commit, run `git fetch` and then `git log origin/main..HEAD` (a plain `git status` only compares with the last fetch). If you did not re-check, say "as of my last check at <time>".
 - **Resumed or compacted sessions.** After a session resumes or its context is compacted, re-read this Index and the standards for the task in hand before committing or editing documents. A summary of earlier work does not carry the current rules.
 - **Note your own oversights.** When you notice a mistake of your own or a gap in the process, say so plainly and propose a fix so it does not happen again.
+- **Apply an improvement everywhere it applies.** When a layout, control or behaviour is improved on one screen, apply it to every screen with the same pattern, and say where it was and was not applied.
 - **Read the minimum number of files.** Use targeted search, not repository-wide scans.
 - **Move rather than delete.** Search for references before moving a file, update them in the same session, and list what was moved.
 - **Ask when ambiguous.** Do not guess at a requirement that materially changes the result.

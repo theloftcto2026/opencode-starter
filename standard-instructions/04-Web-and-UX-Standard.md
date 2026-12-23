@@ -1,9 +1,10 @@
 # Web & UX Standard
 
-**Version:** 1.3
+**Version:** 1.4
 **Date:** Generated with opencode-starter
 **Status:** Active. Reference for every screen built, web or mobile.
 
+**Changelog v1.4:** Section 1 adds two required rules: a screen that updates by itself keeps what the user is typing, and controls marked hidden are checked to be really hidden.
 **Changelog v1.3:** Part B adds a design-review checklist (Nielsen's 10 usability heuristics), names the platform guidelines to follow when unsure, and lists five WCAG 2.2 checks that automated tools usually miss.
 **Changelog v1.2:** New Section 7: demos and prototypes start with an approved brief, and vague words such as "app" are resolved before building.
 **Changelog v1.1:** Section 1 adds a rule to consult a current web-practice reference when writing front-end code.
@@ -20,6 +21,8 @@
 - Every page and every action must be fully usable on a phone: navigation, forms, tables (stack or scroll inside their own container), modals, dashboards.
 - Touch targets at least 44 × 44 px; body text at least 16 px; inputs at 16 px so iOS does not zoom.
 - Single-pane navigation on mobile for list/detail views, with an explicit back control.
+- A screen that redraws by itself (a new message, a status change, a timed refresh) keeps the unsent text, the cursor, the chosen files and the scroll position. Typed text is cleared only when the user sends or discards it.
+- A control marked `hidden` must really be hidden: a class that sets `display` overrides the attribute. Add a `[hidden]` rule for it and look at the page.
 - Images responsive (`max-width: 100%`, sensible `srcset` / lazy loading); the primary content and call to action visible without scrolling on a phone.
 - Assume mid-range phones and mobile data: keep pages light.
 - When writing HTML, CSS or client-side JavaScript, consult a current web-practice reference (for example the `modern-web-guidance` skill in `SKILLS-SETUP.md`) before relying on remembered patterns, because browser features change quickly. Where it disagrees with this standard, this standard wins; note the conflict in the delivery summary.
